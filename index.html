@@ -1,0 +1,958 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Swadhyay Library — A modern, classic self-study library and quiet reading hall in Naya Tola, Lalbagh, Patna. Open daily 6:00 AM to 11:00 PM.">
+  <title>Swadhyay Library — Quiet Study Hall &amp; Reading Room, Patna</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#C58B32',
+        'light-primary': '#4E051A',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#6B1D2F',
+        'light-on-primary-container': '#FFECED',
+        'light-secondary': '#825500',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFEEDC',
+        'light-on-secondary-container': '#452B00',
+        'light-tertiary': '#002C16',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#B2F1C5',
+        'light-on-tertiary-container': '#00210F',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FBF9F5',
+        'light-on-background': '#1B1C1A',
+        'light-surface': '#FBF9F5',
+        'light-surface-dim': '#DBDAD6',
+        'light-surface-bright': '#FBF9F5',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F3EF',
+        'light-surface-container': '#EFEEEA',
+        'light-surface-container-high': '#EAE8E4',
+        'light-surface-container-highest': '#E4E2DE',
+        'light-on-surface': '#1B1C1A',
+        'light-surface-variant': '#F7DCDE',
+        'light-on-surface-variant': '#544244',
+        'light-outline': '#877274',
+        'light-outline-variant': '#DAC0C2',
+        'light-inverse-surface': '#30312E',
+        'light-inverse-on-surface': '#F2F0ED',
+        'light-inverse-primary': '#FFB2BC',
+        'dark-primary': '#FFB2BC',
+        'dark-on-primary': '#5E1326',
+        'dark-primary-container': '#6B1D2F',
+        'dark-on-primary-container': '#FFECED',
+        'dark-secondary': '#FBBA5D',
+        'dark-on-secondary': '#452B00',
+        'dark-secondary-container': '#936001',
+        'dark-on-secondary-container': '#FFE9D0',
+        'dark-tertiary': '#97D4AA',
+        'dark-on-tertiary': '#00391E',
+        'dark-tertiary-container': '#004425',
+        'dark-on-tertiary-container': '#B2F1C5',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#131412',
+        'dark-on-background': '#E4E2DE',
+        'dark-surface': '#131412',
+        'dark-surface-dim': '#131412',
+        'dark-surface-bright': '#393937',
+        'dark-surface-container-lowest': '#0E0E0D',
+        'dark-surface-container-low': '#1B1C1A',
+        'dark-surface-container': '#1F201E',
+        'dark-surface-container-high': '#2A2A28',
+        'dark-surface-container-highest': '#343533',
+        'dark-on-surface': '#E4E2DE',
+        'dark-surface-variant': '#544244',
+        'dark-on-surface-variant': '#DAC0C2',
+        'dark-outline': '#A28B8D',
+        'dark-outline-variant': '#544244',
+        'dark-inverse-surface': '#E4E2DE',
+        'dark-inverse-on-surface': '#30312E',
+        'dark-inverse-primary': '#9A4152',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-md': '48px',
+        'section-lg': '80px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Instrument Serif"', 'sans-serif'],
+        'headline': ['"Instrument Serif"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '68px', letterSpacing: '-1px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-md': ['48px', { lineHeight: '54px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '400' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Instrument+Serif:ital@0;1&amp;family=Source+Code+Pro:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] {
+      display: none !important;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-primary selection:text-light-on-primary">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Sticky Editorial Header -->
+    <header class="sticky top-0 z-40 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-6xl mx-auto px-gutter-md md:px-page-margin h-16 md:h-20 flex items-center justify-between gap-gutter-md">
+        <a href="#top" class="flex items-center gap-gutter-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary rounded-sm">
+          <span class="w-9 h-9 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">local_library</span>
+          </span>
+          <div class="flex flex-col">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface leading-none">Swadhyay Library</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Naya Tola · Patna</span>
+          </div>
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-gutter-lg">
+          <a href="#facilities" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">Facilities</a>
+          <a href="#gallery" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">Gallery</a>
+          <a href="#shifts" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">Shifts &amp; Fees</a>
+          <a href="#location" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">Location</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <!-- COMPONENT: button-primary -->
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" onclick="openVisitModal(&#39;General Visit&#39;)" class="hidden sm:inline-flex items-center justify-center gap-gutter-sm bg-light-primary text-light-on-primary px-gutter-md md:px-gutter-lg py-2.5 rounded DEFAULT transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Book a Visit</span>
+          </button>
+
+          <!-- Mobile Menu Toggle -->
+          <button id="mobile-menu-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-nav-drawer" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container-high">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div id="mobile-nav-drawer" class="hidden md:hidden border-t border-light-outline-variant bg-light-surface-container-low px-gutter-md py-gutter-md">
+        <nav aria-label="Mobile navigation" class="flex flex-col gap-gutter-sm">
+          <a href="#facilities" onclick="closeMobileMenu()" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface py-2 px-gutter-sm rounded DEFAULT hover:bg-light-surface-container-high">Facilities</a>
+          <a href="#gallery" onclick="closeMobileMenu()" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface py-2 px-gutter-sm rounded DEFAULT hover:bg-light-surface-container-high">Gallery</a>
+          <a href="#shifts" onclick="closeMobileMenu()" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface py-2 px-gutter-sm rounded DEFAULT hover:bg-light-surface-container-high">Shifts &amp; Fees</a>
+          <a href="#location" onclick="closeMobileMenu()" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface py-2 px-gutter-sm rounded DEFAULT hover:bg-light-surface-container-high">Location &amp; Hours</a>
+          <button type="button" onclick="closeMobileMenu(); openVisitModal(&#39;General Visit&#39;)" class="mt-2 w-full inline-flex items-center justify-center bg-light-primary text-light-on-primary px-gutter-lg py-2.5 rounded DEFAULT">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Book a Free Visit</span>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- Full-Bleed Editorial Hero -->
+      <section class="relative bg-light-inverse-surface text-light-inverse-on-surface overflow-hidden">
+        <div class="absolute inset-0">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrA3CgzS-z69bC5lZqIm30L71xuBgBFXC-pW1XcCkySTNFL2KQ_wKGpvV0gBVNNpwx_-o8mCiw8irQdeGgPWnQajFXo5WIBNDCBP8IgWgy6_gDFw490zwpqwhC748rZprBtWtA78e2oGTiC-uGBTSkCXXKl_dNMS9ixZxU4HgrFwOo12csLsdcwLm_z7Lk56qYkwdlvAFebAnVhLmk-xstZF_iQ3wrNCALLOGiP_mRj3l_uM2-_2mqA8Yeo" alt="Students studying in the quiet climate-controlled reading hall at Swadhyay Library" class="w-full h-full object-cover opacity-35">
+          <div class="absolute inset-0 bg-gradient-to-b from-light-inverse-surface/75 via-light-inverse-surface/70 to-light-inverse-surface/90"></div>
+        </div>
+
+        <div class="relative max-w-5xl mx-auto px-gutter-md md:px-page-margin py-section-md md:py-section-lg text-center flex flex-col items-center gap-gutter-lg">
+          <div class="inline-flex items-center gap-gutter-sm px-gutter-md py-1.5 rounded-full bg-light-primary-container border border-accent/40 text-light-on-primary-container">
+            <span class="material-symbols-outlined text-label-lg text-accent" aria-hidden="true">schedule</span>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm tabular-nums">OPEN DAILY · 06:00 AM – 11:00 PM</span>
+          </div>
+
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-light-inverse-on-surface text-balance max-w-3xl">
+            A Quiet Sanctuary for Focused Study in Patna
+          </h1>
+
+          <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-light-inverse-on-surface/90 text-pretty max-w-2xl">
+            Thoughtfully organized individual desks, warm task lighting, high-speed fiber Wi-Fi, and a disciplined reading environment at Siddhi Vinayak Villa, Naya Tola.
+          </p>
+
+          <div class="flex flex-wrap items-center justify-center gap-gutter-md pt-gutter-xs">
+            <a href="#facilities" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm bg-light-primary text-light-on-primary px-gutter-lg py-2.5 rounded DEFAULT transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Explore Facilities</span>
+            </a>
+
+            <a href="#gallery" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm bg-light-surface text-light-primary px-gutter-lg py-2.5 rounded DEFAULT transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">photo_library</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">View Photo Gallery</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Horizontal Facility Strip -->
+      <section aria-label="Core library highlights" class="bg-light-surface-container-low border-b border-light-outline-variant">
+        <div class="max-w-6xl mx-auto px-gutter-md md:px-page-margin py-gutter-lg grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg">
+          <div class="flex items-center gap-gutter-md">
+            <span class="w-10 h-10 rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex items-center justify-center text-light-primary shrink-0">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">wifi</span>
+            </span>
+            <div>
+              <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Dual-Band Wi-Fi</p>
+              <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">High-speed fiber</p>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-gutter-md">
+            <span class="w-10 h-10 rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex items-center justify-center text-light-primary shrink-0">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">light</span>
+            </span>
+            <div>
+              <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Desk Task Lamps</p>
+              <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Eye-comfort LEDs</p>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-gutter-md">
+            <span class="w-10 h-10 rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex items-center justify-center text-light-primary shrink-0">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">ac_unit</span>
+            </span>
+            <div>
+              <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Climate Controlled</p>
+              <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Quiet AC halls</p>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-gutter-md">
+            <span class="w-10 h-10 rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex items-center justify-center text-light-primary shrink-0">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">power</span>
+            </span>
+            <div>
+              <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Power at Every Seat</p>
+              <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Dedicated sockets</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Interactive Study Zones & Facilities -->
+      <section id="facilities" class="max-w-6xl mx-auto px-gutter-md md:px-page-margin py-section-md md:py-section-lg">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-gutter-xl">
+          <div class="max-w-2xl">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary uppercase tracking-wider">Study Zones &amp; Amenities</span>
+            <h2 data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-light-on-surface text-balance mt-1">
+              Designed for Deep, Uninterrupted Focus
+            </h2>
+          </div>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant max-w-md text-pretty">
+            Switch between our dedicated study zones to inspect desk ergonomics, lighting, and reference resources.
+          </p>
+        </div>
+
+        <!-- COMPONENT: tabs-with-icon -->
+        <div data-component-id="tabs-with-icon" data-component-type="tabs" data-component-variant="with-icon" class="flex flex-col gap-gutter-lg">
+          <div role="tablist" aria-label="Study zones" class="flex flex-wrap items-center gap-gutter-sm">
+            <button role="tab" id="tab-zone-quiet" aria-selected="true" aria-controls="panel-zone-quiet" tabindex="0" onclick="selectZoneTab(&#39;quiet&#39;)" class="zone-tab inline-flex items-center gap-gutter-sm px-gutter-lg py-2.5 rounded-full bg-light-primary text-light-on-primary transition-colors duration-state-change ease-state-change focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">menu_book</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Quiet Reading Hall</span>
+            </button>
+
+            <button role="tab" id="tab-zone-digital" aria-selected="false" aria-controls="panel-zone-digital" tabindex="-1" onclick="selectZoneTab(&#39;digital&#39;)" class="zone-tab inline-flex items-center gap-gutter-sm px-gutter-lg py-2.5 rounded-full bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-high focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">laptop_mac</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Digital &amp; Exam Zone</span>
+            </button>
+
+            <button role="tab" id="tab-zone-archive" aria-selected="false" aria-controls="panel-zone-archive" tabindex="-1" onclick="selectZoneTab(&#39;archive&#39;)" class="zone-tab inline-flex items-center gap-gutter-sm px-gutter-lg py-2.5 rounded-full bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-high focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">auto_stories</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Reference &amp; Lounge</span>
+            </button>
+          </div>
+
+          <!-- Panel 1: Quiet Reading Hall -->
+          <div role="tabpanel" id="panel-zone-quiet" aria-labelledby="tab-zone-quiet" tabindex="0" class="zone-panel bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden grid grid-cols-1 lg:grid-cols-12">
+            <div class="lg:col-span-7 aspect-video lg:aspect-auto bg-light-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBJK1xx6Jk7SMS8f_MOcFfGuIeHNRF8n1el6RhwJWSqXzGUx3p-FichTYoLIZ2PAFVV9cgvkmcMZmSK0oaty_ZHUwaCtdp1g0eI5E2M1_z8lZq5PR1QG-XNDt5sFqDYae7xvMZv5_UQOPDjb9bVSbVuHzpG-gSvww_dIFdyBxnNmuVsNkDzx8kYSHwWN4X-2NKgw3uesrQFginKAskiSutjSEEC9vK6iCX5X5v2SLv0b7hK8IuxepXPdP4" alt="Walnut study desks with individual task lamps and students reading quietly" class="w-full h-full object-cover">
+            </div>
+            <div class="lg:col-span-5 p-gutter-lg md:p-gutter-xl flex flex-col justify-between gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary uppercase tracking-wider">Zone 01 · Silent Floor</span>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-tertiary bg-light-tertiary-container px-gutter-sm py-1 rounded-full">Zero-Noise Policy</span>
+                </div>
+                <h3 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">
+                  Partitioned Walnut Desks
+                </h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                  Built for UPSC, BPSC, NEET, JEE, and university scholars who need hours of unbroken concentration. Wide desks comfortably hold textbooks, notebooks, and a laptop side by side.
+                </p>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md pt-gutter-md border-t border-light-outline-variant">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-light-primary text-title-md" aria-hidden="true">check_circle</span>
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Warm LED desk bar</span>
+                </div>
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-light-primary text-title-md" aria-hidden="true">check_circle</span>
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Ergonomic cushioned chair</span>
+                </div>
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-light-primary text-title-md" aria-hidden="true">check_circle</span>
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Under-desk bag storage</span>
+                </div>
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-light-primary text-title-md" aria-hidden="true">check_circle</span>
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">RO chilled drinking water</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Panel 2: Digital & Exam Zone -->
+          <div role="tabpanel" id="panel-zone-digital" aria-labelledby="tab-zone-digital" tabindex="0" hidden class="zone-panel bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden grid grid-cols-1 lg:grid-cols-12">
+            <div class="lg:col-span-7 aspect-video lg:aspect-auto bg-light-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBJmUXYMfUMnCf2AWzRfZ8aO-rpXpaTw7lfcWWIELw5AcYr5WVjdaKcOMbfZBu1US-V5XMN37WO7sZW7Wqv-QhqPbhb5-kaYDzUzXCp5jYJ1w4sKS5Emf_AQOK6OQf_O18j5bYoY0USfeAJCfU0RLA7gjdIZtlOfDmjJeZe66N_3J1llNp8RZMdBOzY_p2Uld2c7jnTDXskOmLag1QSGhDfU4dsa9Eu4OnCMSqI3v8Q4rqnwCJJJ5fc9-nQ" alt="Students working on laptops with individual power outlets in the digital study zone" class="w-full h-full object-cover">
+            </div>
+            <div class="lg:col-span-5 p-gutter-lg md:p-gutter-xl flex flex-col justify-between gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary uppercase tracking-wider">Zone 02 · Connected</span>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-tertiary bg-light-tertiary-container px-gutter-sm py-1 rounded-full">Fiber + UPS</span>
+                </div>
+                <h3 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">
+                  Online Lectures &amp; Mock Tests
+                </h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                  Optimized for students attending live classes, coding, or taking timed online test series. Every workstation includes a dedicated 3-pin socket and uninterrupted backup power.
+                </p>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md pt-gutter-md border-t border-light-outline-variant">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-light-primary text-title-md" aria-hidden="true">check_circle</span>
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">High-speed 5GHz Wi-Fi</span>
+                </div>
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-light-primary text-title-md" aria-hidden="true">check_circle</span>
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">24×7 inverter &amp; DG backup</span>
+                </div>
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-light-primary text-title-md" aria-hidden="true">check_circle</span>
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Natural garden window view</span>
+                </div>
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-light-primary text-title-md" aria-hidden="true">check_circle</span>
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">CCTV-monitored safety</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Panel 3: Reference & Lounge -->
+          <div role="tabpanel" id="panel-zone-archive" aria-labelledby="tab-zone-archive" tabindex="0" hidden class="zone-panel bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden grid grid-cols-1 lg:grid-cols-12">
+            <div class="lg:col-span-7 aspect-video lg:aspect-auto bg-light-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCziKnQ_ezSW_OAPP1T1r3o4IbRgn_wddEe3SMDymBHqHlSchD0A-x46z6E8yaGYwMomE4wucEi2GX7Va3ORB7aZ1t2d4o-yzeDrtvjNDF-nqYuTw5wr9nFgd6HFEV9osQBoJ3iDKgTbdSFW7OHcsbeFjb7vbXO5W2S6SSM6-__0RqFzeYp8fGFI8DH96g4z_Qe7uu45ME0C7tDD_gi2iIBRs9IUUyUs02zgTo5VF0NTEFnHwwYWaA8t2Lh" alt="Warm wood-paneled reference shelves and comfortable reading seating" class="w-full h-full object-cover">
+            </div>
+            <div class="lg:col-span-5 p-gutter-lg md:p-gutter-xl flex flex-col justify-between gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary uppercase tracking-wider">Zone 03 · Archive</span>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-tertiary bg-light-tertiary-container px-gutter-sm py-1 rounded-full">Curated Shelves</span>
+                </div>
+                <h3 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">
+                  Reference Books &amp; Daily Press
+                </h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                  Browse standard competitive reference volumes, monthly current-affairs magazines, and English &amp; Hindi daily newspapers in a calm, well-lit lounge setting.
+                </p>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md pt-gutter-md border-t border-light-outline-variant">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-light-primary text-title-md" aria-hidden="true">check_circle</span>
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Daily newspapers</span>
+                </div>
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-light-primary text-title-md" aria-hidden="true">check_circle</span>
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Monthly magazines</span>
+                </div>
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-light-primary text-title-md" aria-hidden="true">check_circle</span>
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Personal locker option</span>
+                </div>
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-light-primary text-title-md" aria-hidden="true">check_circle</span>
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Clean washrooms</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Curated Photo Gallery with Filter & Lightbox -->
+      <section id="gallery" class="bg-light-surface-container-low border-y border-light-outline-variant py-section-md md:py-section-lg">
+        <div class="max-w-6xl mx-auto px-gutter-md md:px-page-margin">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-gutter-xl">
+            <div>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary uppercase tracking-wider">Inside the Library</span>
+              <h2 data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-light-on-surface text-balance mt-1">
+                Explore Our Reading Spaces
+              </h2>
+            </div>
+
+            <!-- Gallery Category Filter Pills -->
+            <div role="group" aria-label="Filter gallery photos" class="flex flex-wrap items-center gap-gutter-sm">
+              <button type="button" onclick="filterGallery(&#39;all&#39;, this)" class="gallery-filter px-gutter-md py-2 rounded-full bg-light-primary text-light-on-primary transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">All Spaces</span>
+              </button>
+              <button type="button" onclick="filterGallery(&#39;halls&#39;, this)" class="gallery-filter px-gutter-md py-2 rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant hover:bg-light-surface-container-high transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Study Halls</span>
+              </button>
+              <button type="button" onclick="filterGallery(&#39;books&#39;, this)" class="gallery-filter px-gutter-md py-2 rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant hover:bg-light-surface-container-high transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Books &amp; Nooks</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Responsive Photo Grid -->
+          <div id="gallery-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+            <!-- Photo 1 -->
+            <div role="button" tabindex="0" data-category="halls" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" onclick="openLightbox(0)" onkeydown="if(event.key===&#39;Enter&#39;||event.key===&#39; &#39;){event.preventDefault();openLightbox(0);}" class="gallery-item group bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden cursor-pointer flex flex-col h-full transition-colors duration-state-change ease-state-change hover:border-light-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+              <div class="aspect-video overflow-hidden bg-light-surface-container">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBJK1xx6Jk7SMS8f_MOcFfGuIeHNRF8n1el6RhwJWSqXzGUx3p-FichTYoLIZ2PAFVV9cgvkmcMZmSK0oaty_ZHUwaCtdp1g0eI5E2M1_z8lZq5PR1QG-XNDt5sFqDYae7xvMZv5_UQOPDjb9bVSbVuHzpG-gSvww_dIFdyBxnNmuVsNkDzx8kYSHwWN4X-2NKgw3uesrQFginKAskiSutjSEEC9vK6iCX5X5v2SLv0b7hK8IuxepXPdP4" alt="Main Study Hall with walnut partitions and task lighting" class="w-full h-full object-cover transition-transform duration-surface-enter ease-surface-enter group-hover:scale-105">
+              </div>
+              <div class="p-gutter-md flex items-center justify-between gap-gutter-sm">
+                <div>
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Main Reading Hall</h3>
+                  <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Partitioned desks &amp; warm lamps</p>
+                </div>
+                <span class="material-symbols-outlined text-light-primary text-title-lg" aria-hidden="true">open_in_full</span>
+              </div>
+            </div>
+
+            <!-- Photo 2 -->
+            <div role="button" tabindex="0" data-category="halls" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" onclick="openLightbox(1)" onkeydown="if(event.key===&#39;Enter&#39;||event.key===&#39; &#39;){event.preventDefault();openLightbox(1);}" class="gallery-item group bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden cursor-pointer flex flex-col h-full transition-colors duration-state-change ease-state-change hover:border-light-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+              <div class="aspect-video overflow-hidden bg-light-surface-container">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrA3CgzS-z69bC5lZqIm30L71xuBgBFXC-pW1XcCkySTNFL2KQ_wKGpvV0gBVNNpwx_-o8mCiw8irQdeGgPWnQajFXo5WIBNDCBP8IgWgy6_gDFw490zwpqwhC748rZprBtWtA78e2oGTiC-uGBTSkCXXKl_dNMS9ixZxU4HgrFwOo12csLsdcwLm_z7Lk56qYkwdlvAFebAnVhLmk-xstZF_iQ3wrNCALLOGiP_mRj3l_uM2-_2mqA8Yeo" alt="High-ceiling quiet study zone with Wi-Fi and air conditioning" class="w-full h-full object-cover transition-transform duration-surface-enter ease-surface-enter group-hover:scale-105">
+              </div>
+              <div class="p-gutter-md flex items-center justify-between gap-gutter-sm">
+                <div>
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Quiet Study Zone</h3>
+                  <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Air-conditioned &amp; Wi-Fi enabled</p>
+                </div>
+                <span class="material-symbols-outlined text-light-primary text-title-lg" aria-hidden="true">open_in_full</span>
+              </div>
+            </div>
+
+            <!-- Photo 3 -->
+            <div role="button" tabindex="0" data-category="halls" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" onclick="openLightbox(2)" onkeydown="if(event.key===&#39;Enter&#39;||event.key===&#39; &#39;){event.preventDefault();openLightbox(2);}" class="gallery-item group bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden cursor-pointer flex flex-col h-full transition-colors duration-state-change ease-state-change hover:border-light-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+              <div class="aspect-video overflow-hidden bg-light-surface-container">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBJmUXYMfUMnCf2AWzRfZ8aO-rpXpaTw7lfcWWIELw5AcYr5WVjdaKcOMbfZBu1US-V5XMN37WO7sZW7Wqv-QhqPbhb5-kaYDzUzXCp5jYJ1w4sKS5Emf_AQOK6OQf_O18j5bYoY0USfeAJCfU0RLA7gjdIZtlOfDmjJeZe66N_3J1llNp8RZMdBOzY_p2Uld2c7jnTDXskOmLag1QSGhDfU4dsa9Eu4OnCMSqI3v8Q4rqnwCJJJ5fc9-nQ" alt="Students preparing for exams at individual illuminated desks" class="w-full h-full object-cover transition-transform duration-surface-enter ease-surface-enter group-hover:scale-105">
+              </div>
+              <div class="p-gutter-md flex items-center justify-between gap-gutter-sm">
+                <div>
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Focused Workstations</h3>
+                  <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Power outlets at every desk</p>
+                </div>
+                <span class="material-symbols-outlined text-light-primary text-title-lg" aria-hidden="true">open_in_full</span>
+              </div>
+            </div>
+
+            <!-- Photo 4 -->
+            <div role="button" tabindex="0" data-category="books" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" onclick="openLightbox(3)" onkeydown="if(event.key===&#39;Enter&#39;||event.key===&#39; &#39;){event.preventDefault();openLightbox(3);}" class="gallery-item group bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden cursor-pointer flex flex-col h-full transition-colors duration-state-change ease-state-change hover:border-light-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+              <div class="aspect-video overflow-hidden bg-light-surface-container">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCziKnQ_ezSW_OAPP1T1r3o4IbRgn_wddEe3SMDymBHqHlSchD0A-x46z6E8yaGYwMomE4wucEi2GX7Va3ORB7aZ1t2d4o-yzeDrtvjNDF-nqYuTw5wr9nFgd6HFEV9osQBoJ3iDKgTbdSFW7OHcsbeFjb7vbXO5W2S6SSM6-__0RqFzeYp8fGFI8DH96g4z_Qe7uu45ME0C7tDD_gi2iIBRs9IUUyUs02zgTo5VF0NTEFnHwwYWaA8t2Lh" alt="Classic timber bookshelves and cozy reading lounge" class="w-full h-full object-cover transition-transform duration-surface-enter ease-surface-enter group-hover:scale-105">
+              </div>
+              <div class="p-gutter-md flex items-center justify-between gap-gutter-sm">
+                <div>
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Classic Reading Lounge</h3>
+                  <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Timber shelves &amp; natural light</p>
+                </div>
+                <span class="material-symbols-outlined text-light-primary text-title-lg" aria-hidden="true">open_in_full</span>
+              </div>
+            </div>
+
+            <!-- Photo 5 -->
+            <div role="button" tabindex="0" data-category="books" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" onclick="openLightbox(4)" onkeydown="if(event.key===&#39;Enter&#39;||event.key===&#39; &#39;){event.preventDefault();openLightbox(4);}" class="gallery-item group bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden cursor-pointer flex flex-col h-full transition-colors duration-state-change ease-state-change hover:border-light-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+              <div class="aspect-video overflow-hidden bg-light-surface-container">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAAejxWBdeVn96oWTAHWq_gJ0s-ypFcqG8IdXJx0KFZobaAGrOm6E5ehVQxRZ5KAu-k4jIT547bCuON6KDHzu2HiKV49MB7ly-i_n_rF1FQHhtwTzjq07hcxPojo_mevqOEQWea_HJ7-Pcsk1xra3JgSdRxRlAHnaDSaJSPUCIWqpKcVpliEEbsn9Dlp7cibhAiujbMn4uP7WORxo8K4MPncRJpksOlAjEjKacKB_XOE1ZaAaS-E5k-t3FU" alt="Bright architectural multi-level bookshelves and study tables" class="w-full h-full object-cover transition-transform duration-surface-enter ease-surface-enter group-hover:scale-105">
+              </div>
+              <div class="p-gutter-md flex items-center justify-between gap-gutter-sm">
+                <div>
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Architectural Stacks</h3>
+                  <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Organized reference aisles</p>
+                </div>
+                <span class="material-symbols-outlined text-light-primary text-title-lg" aria-hidden="true">open_in_full</span>
+              </div>
+            </div>
+
+            <!-- Photo 6 -->
+            <div role="button" tabindex="0" data-category="books" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" onclick="openLightbox(5)" onkeydown="if(event.key===&#39;Enter&#39;||event.key===&#39; &#39;){event.preventDefault();openLightbox(5);}" class="gallery-item group bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden cursor-pointer flex flex-col h-full transition-colors duration-state-change ease-state-change hover:border-light-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+              <div class="aspect-video overflow-hidden bg-light-surface-container">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDFFYld8SSiaNpSvEcK1k7cmuEX29PxjsaziUzJhRdAHX1VSqbzluxINl1EBZjaQFjlhIDTKS9k9A7j204hYqEoXov9RJnz0mtRDDMk_5M6U7Td64Q-eOdn5c9DTaH-mJiNDYVF0QJTUh3o8DhNMO30NwAwVP1igIjZF6AxoOx548kujOb8sUHbcW_pG73I-OLzYHP45QjkDTG5siScCgvw3VfSaCZ6Dc3lNfnCv9DzlcXVDB2NEhGArlyQ" alt="Calm desk setup for deep note-taking and revision" class="w-full h-full object-cover transition-transform duration-surface-enter ease-surface-enter group-hover:scale-105">
+              </div>
+              <div class="p-gutter-md flex items-center justify-between gap-gutter-sm">
+                <div>
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Revision &amp; Note-Taking</h3>
+                  <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Clutter-free desk surface</p>
+                </div>
+                <span class="material-symbols-outlined text-light-primary text-title-lg" aria-hidden="true">open_in_full</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Membership Shifts & Fees -->
+      <section id="shifts" class="max-w-6xl mx-auto px-gutter-md md:px-page-margin py-section-md md:py-section-lg">
+        <div class="text-center max-w-2xl mx-auto mb-gutter-xl">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary uppercase tracking-wider">Membership Plans</span>
+          <h2 data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-light-on-surface text-balance mt-1">
+            Flexible Study Shifts
+          </h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant mt-gutter-sm text-pretty">
+            Choose a morning, evening, or full-day reserved desk. All memberships include high-speed Wi-Fi, AC comfort, and RO water.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+          <!-- Shift 1: Morning -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-lg h-full">
+            <div class="flex flex-col gap-gutter-md">
+              <header class="flex items-baseline justify-between gap-gutter-sm">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Morning Shift</h3>
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums">₹650/mo</span>
+              </header>
+              <div class="inline-flex items-center gap-gutter-xs text-light-secondary">
+                <span class="material-symbols-outlined text-label-lg" aria-hidden="true">wb_sunny</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm tabular-nums">06:00 AM – 02:00 PM</span>
+              </div>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                Ideal for early risers and college students seeking eight quiet morning hours before afternoon classes.
+              </p>
+            </div>
+            <footer class="pt-gutter-md border-t border-light-outline-variant">
+              <button type="button" onclick="openVisitModal(&#39;Morning Shift (6 AM – 2 PM)&#39;)" class="w-full inline-flex items-center justify-center bg-light-surface-container-low text-light-primary border border-light-outline-variant px-gutter-md py-2.5 rounded DEFAULT transition-colors duration-state-change ease-state-change hover:bg-light-primary hover:text-light-on-primary">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Inquire for Morning</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Shift 2: Full-Day Reserved (Featured) -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest border-2 border-light-primary rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-lg h-full">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm bg-light-primary text-light-on-primary px-gutter-sm py-1 rounded-full">Most Popular</span>
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums">₹1,100/mo</span>
+              </div>
+              <header>
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Full-Day Reserved Desk</h3>
+                <div class="inline-flex items-center gap-gutter-xs text-light-secondary mt-1">
+                  <span class="material-symbols-outlined text-label-lg" aria-hidden="true">schedule</span>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm tabular-nums">06:00 AM – 11:00 PM</span>
+                </div>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                Your own permanent desk all day long, complete with personal locker access for books and study materials.
+              </p>
+            </div>
+            <footer class="pt-gutter-md border-t border-light-outline-variant">
+              <button type="button" onclick="openVisitModal(&#39;Full-Day Reserved Desk (6 AM – 11 PM)&#39;)" class="w-full inline-flex items-center justify-center bg-light-primary text-light-on-primary px-gutter-md py-2.5 rounded DEFAULT transition-colors duration-state-change ease-state-change hover:bg-light-primary-container">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Reserve Full-Day Desk</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Shift 3: Evening -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-lg h-full">
+            <div class="flex flex-col gap-gutter-md">
+              <header class="flex items-baseline justify-between gap-gutter-sm">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Evening Shift</h3>
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums">₹650/mo</span>
+              </header>
+              <div class="inline-flex items-center gap-gutter-xs text-light-secondary">
+                <span class="material-symbols-outlined text-label-lg" aria-hidden="true">nights_stay</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm tabular-nums">02:00 PM – 11:00 PM</span>
+              </div>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                Designed for working professionals and afternoon learners who prefer calm late-evening revision.
+              </p>
+            </div>
+            <footer class="pt-gutter-md border-t border-light-outline-variant">
+              <button type="button" onclick="openVisitModal(&#39;Evening Shift (2 PM – 11 PM)&#39;)" class="w-full inline-flex items-center justify-center bg-light-surface-container-low text-light-primary border border-light-outline-variant px-gutter-md py-2.5 rounded DEFAULT transition-colors duration-state-change ease-state-change hover:bg-light-primary hover:text-light-on-primary">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Inquire for Evening</span>
+              </button>
+            </footer>
+          </article>
+        </div>
+      </section>
+
+      <!-- Location, Address & Visit Inquiry -->
+      <section id="location" class="bg-light-surface-container-low border-t border-light-outline-variant py-section-md md:py-section-lg">
+        <div class="max-w-6xl mx-auto px-gutter-md md:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+          <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
+            <div>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary uppercase tracking-wider">Visit Us in Patna</span>
+              <h2 data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-light-on-surface text-balance mt-1">
+                Find Swadhyay Library
+              </h2>
+            </div>
+
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="flex items-start gap-gutter-md">
+                <span class="material-symbols-outlined text-light-primary text-headline-md shrink-0 mt-0.5" aria-hidden="true">location_on</span>
+                <div>
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Address</h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty mt-1">
+                    Siddhi Vinayak Villa, Ramna Rd, Mod,<br>
+                    Opposite Rimjhim Hotel, Naya Tola,<br>
+                    Lalbagh, Patna, Bihar 800016
+                  </p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-gutter-md pt-gutter-md border-t border-light-outline-variant">
+                <span class="material-symbols-outlined text-light-primary text-headline-md shrink-0 mt-0.5" aria-hidden="true">schedule</span>
+                <div>
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Opening Hours</h3>
+                  <p data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface-variant tabular-nums mt-1">
+                    Monday – Sunday · 06:00 AM – 11:00 PM
+                  </p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-gutter-md pt-gutter-md border-t border-light-outline-variant">
+                <span class="material-symbols-outlined text-light-primary text-headline-md shrink-0 mt-0.5" aria-hidden="true">call</span>
+                <div class="min-w-0">
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Desk &amp; Membership Inquiry</h3>
+                  <p data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface-variant tabular-nums break-words mt-1">
+                    +91 98350 00000 · hello@swadhyaylibrary.in
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-gutter-md">
+              <a href="https://share.google/L4q4cQOO7vAYOZy1h" target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm bg-light-primary text-light-on-primary px-gutter-lg py-3 rounded DEFAULT transition-colors duration-state-change ease-state-change hover:bg-light-primary-container">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">near_me</span>
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Open in Google Maps</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Inline Free Trial Visit Form -->
+          <div class="lg:col-span-6 bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg md:p-gutter-xl">
+            <h3 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">
+              Book a Free Trial Visit
+            </h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant mt-1 mb-gutter-lg text-pretty">
+              Walk in to tour the study hall and test a desk before joining. Leave your details below and we will hold a trial pass for you.
+            </p>
+
+            <form id="inline-visit-form" onsubmit="handleVisitSubmit(event, &#39;inline-visit-success&#39;)" class="flex flex-col gap-gutter-md">
+              <div>
+                <label for="visit-name" data-design-text-token="label-lg" class="block font-label text-label-lg text-light-on-surface mb-1">Full Name</label>
+                <input id="visit-name" type="text" required placeholder="e.g., Aarav Kumar" class="w-full rounded DEFAULT border-light-outline-variant bg-light-surface text-light-on-surface focus:border-light-primary focus:ring-light-primary">
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                <div>
+                  <label for="visit-phone" data-design-text-token="label-lg" class="block font-label text-label-lg text-light-on-surface mb-1">Phone / WhatsApp</label>
+                  <input id="visit-phone" type="tel" required placeholder="+91 98350 00000" class="w-full rounded DEFAULT border-light-outline-variant bg-light-surface text-light-on-surface focus:border-light-primary focus:ring-light-primary">
+                </div>
+                <div>
+                  <label for="visit-shift" data-design-text-token="label-lg" class="block font-label text-label-lg text-light-on-surface mb-1">Preferred Shift</label>
+                  <select id="visit-shift" class="w-full rounded DEFAULT border-light-outline-variant bg-light-surface text-light-on-surface focus:border-light-primary focus:ring-light-primary">
+                    <option>Morning Shift (6 AM – 2 PM)</option>
+                    <option selected>Full-Day Reserved Desk</option>
+                    <option>Evening Shift (2 PM – 11 PM)</option>
+                  </select>
+                </div>
+              </div>
+
+              <button type="submit" class="mt-2 w-full inline-flex items-center justify-center gap-gutter-sm bg-light-primary text-light-on-primary px-gutter-lg py-3 rounded DEFAULT transition-colors duration-state-change ease-state-change hover:bg-light-primary-container">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Request Trial Pass</span>
+              </button>
+
+              <div id="inline-visit-success" hidden class="p-gutter-md rounded DEFAULT bg-light-tertiary-container text-light-on-tertiary-container flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">check_circle</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md">Thank you! Your trial visit request is noted. Visit us anytime between 6:00 AM and 11:00 PM at Siddhi Vinayak Villa.</span>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Editorial Footer -->
+    <footer class="bg-light-inverse-surface text-light-inverse-on-surface py-gutter-xl border-t border-light-outline-variant">
+      <div class="max-w-6xl mx-auto px-gutter-md md:px-page-margin flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-md">
+        <div>
+          <p data-design-text-token="title-md" class="font-title text-title-md text-light-inverse-on-surface">Swadhyay Library</p>
+          <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-inverse-on-surface/80 mt-1">
+            Siddhi Vinayak Villa, Ramna Rd, Naya Tola, Lalbagh, Patna, Bihar 800016
+          </p>
+        </div>
+        <div class="flex flex-wrap items-center gap-gutter-lg">
+          <a href="#facilities" data-design-text-token="label-sm" class="font-label text-label-sm text-light-inverse-on-surface/80 hover:text-light-inverse-on-surface">Facilities</a>
+          <a href="#gallery" data-design-text-token="label-sm" class="font-label text-label-sm text-light-inverse-on-surface/80 hover:text-light-inverse-on-surface">Gallery</a>
+          <a href="#shifts" data-design-text-token="label-sm" class="font-label text-label-sm text-light-inverse-on-surface/80 hover:text-light-inverse-on-surface">Shifts</a>
+          <a href="#location" data-design-text-token="label-sm" class="font-label text-label-sm text-light-inverse-on-surface/80 hover:text-light-inverse-on-surface">Location</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Photo Gallery Lightbox Modal -->
+  <div id="lightbox-modal" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" hidden class="fixed inset-0 z-50 bg-light-inverse-surface/95 flex items-center justify-center p-gutter-md">
+    <div class="relative max-w-4xl w-full bg-light-surface rounded-md overflow-hidden border border-light-outline-variant">
+      <div class="flex items-center justify-between px-gutter-lg py-gutter-md border-b border-light-outline-variant">
+        <h3 id="lightbox-title" data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Gallery Photo</h3>
+        <button type="button" onclick="closeLightbox()" aria-label="Close photo preview" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container-high">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <div class="aspect-video bg-light-inverse-surface">
+        <img id="lightbox-img" src alt class="w-full h-full object-contain">
+      </div>
+      <div class="px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md bg-light-surface-container-low">
+        <p id="lightbox-caption" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant"></p>
+        <div class="flex items-center gap-gutter-sm shrink-0">
+          <button type="button" onclick="stepLightbox(-1)" aria-label="Previous photo" class="w-9 h-9 rounded-full bg-light-surface-container-lowest border border-light-outline-variant flex items-center justify-center hover:bg-light-surface-container-high">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">chevron_left</span>
+          </button>
+          <button type="button" onclick="stepLightbox(1)" aria-label="Next photo" class="w-9 h-9 rounded-full bg-light-surface-container-lowest border border-light-outline-variant flex items-center justify-center hover:bg-light-surface-container-high">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">chevron_right</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Visit / Shift Inquiry Modal -->
+  <div id="visit-modal" role="dialog" aria-modal="true" aria-labelledby="visit-modal-title" hidden class="fixed inset-0 z-50 bg-light-inverse-surface/80 flex items-center justify-center p-gutter-md">
+    <div class="max-w-md w-full bg-light-surface rounded-md border border-light-outline-variant p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between gap-gutter-md">
+        <h3 id="visit-modal-title" data-design-text-token="headline-md" class="font-body text-headline-md text-light-on-surface">Book a Library Visit</h3>
+        <button type="button" onclick="closeVisitModal()" aria-label="Close booking dialog" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container-high">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+        Reserve a free walk-in tour at Siddhi Vinayak Villa, Naya Tola, Patna.
+      </p>
+      <form onsubmit="handleVisitSubmit(event, &#39;modal-visit-success&#39;)" class="flex flex-col gap-gutter-md">
+        <div>
+          <label for="modal-name" data-design-text-token="label-lg" class="block font-label text-label-lg text-light-on-surface mb-1">Full Name</label>
+          <input id="modal-name" type="text" required placeholder="Your name" class="w-full rounded DEFAULT border-light-outline-variant bg-light-surface text-light-on-surface focus:border-light-primary focus:ring-light-primary">
+        </div>
+        <div>
+          <label for="modal-phone" data-design-text-token="label-lg" class="block font-label text-label-lg text-light-on-surface mb-1">Phone / WhatsApp</label>
+          <input id="modal-phone" type="tel" required placeholder="+91 98350 00000" class="w-full rounded DEFAULT border-light-outline-variant bg-light-surface text-light-on-surface focus:border-light-primary focus:ring-light-primary">
+        </div>
+        <div>
+          <label for="modal-shift" data-design-text-token="label-lg" class="block font-label text-label-lg text-light-on-surface mb-1">Selected Plan</label>
+          <input id="modal-shift" type="text" readonly class="w-full rounded DEFAULT border-light-outline-variant bg-light-surface-container-low text-light-on-surface-variant">
+        </div>
+        <button type="submit" class="w-full inline-flex items-center justify-center bg-light-primary text-light-on-primary px-gutter-lg py-3 rounded DEFAULT hover:bg-light-primary-container">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Confirm Visit Request</span>
+        </button>
+        <div id="modal-visit-success" hidden class="p-gutter-md rounded DEFAULT bg-light-tertiary-container text-light-on-tertiary-container flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">check_circle</span>
+          <span data-design-text-token="body-md" class="font-body text-body-md">Request recorded! We look forward to welcoming you.</span>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script data-stitch-original-script="77fbcd3dbaf10710===../../uploads/generated-image-december-05-2026-4_13pm-913dc3.png|||e3283687d4ccef7b===../../uploads/generated-image-december-05-2026-4_14pm-b8780b.png|||09cf5a0f4b64c1b7===../../uploads/generated-image-december-05-2026-4_18pm-47d05e.png|||7f95d3b929d6b96b===../../uploads/screen-03e0a9.jpg|||b0497fc055e97cc6===../../uploads/screen-1f0d06.jpg|||c800c022d8c40a45===../../uploads/screen-9390e5.jpg">
+    // Mobile menu toggle
+    var mobileBtn = document.getElementById('mobile-menu-btn');
+    var mobileDrawer = document.getElementById('mobile-nav-drawer');
+    if (mobileBtn && mobileDrawer) {
+      mobileBtn.addEventListener('click', function () {
+        var isHidden = mobileDrawer.classList.contains('hidden');
+        mobileDrawer.classList.toggle('hidden', !isHidden);
+        mobileBtn.setAttribute('aria-expanded', isHidden ? 'true' : 'false');
+      });
+    }
+    function closeMobileMenu() {
+      if (mobileDrawer && mobileBtn) {
+        mobileDrawer.classList.add('hidden');
+        mobileBtn.setAttribute('aria-expanded', 'false');
+      }
+    }
+
+    // Study Zone tabs
+    function selectZoneTab(zoneKey) {
+      var keys = ['quiet', 'digital', 'archive'];
+      keys.forEach(function (k) {
+        var tab = document.getElementById('tab-zone-' + k);
+        var panel = document.getElementById('panel-zone-' + k);
+        var active = (k === zoneKey);
+        if (tab) {
+          tab.setAttribute('aria-selected', active ? 'true' : 'false');
+          tab.setAttribute('tabindex', active ? '0' : '-1');
+          if (active) {
+            tab.classList.add('bg-light-primary', 'text-light-on-primary');
+            tab.classList.remove('bg-light-surface-container-low', 'text-light-on-surface-variant', 'border', 'border-light-outline-variant');
+          } else {
+            tab.classList.remove('bg-light-primary', 'text-light-on-primary');
+            tab.classList.add('bg-light-surface-container-low', 'text-light-on-surface-variant', 'border', 'border-light-outline-variant');
+          }
+        }
+        if (panel) {
+          if (active) panel.removeAttribute('hidden');
+          else panel.setAttribute('hidden', '');
+        }
+      });
+    }
+
+    // Gallery filter
+    function filterGallery(category, btn) {
+      var buttons = document.querySelectorAll('.gallery-filter');
+      buttons.forEach(function (b) {
+        b.classList.remove('bg-light-primary', 'text-light-on-primary');
+        b.classList.add('bg-light-surface-container-lowest', 'text-light-on-surface-variant', 'border', 'border-light-outline-variant');
+      });
+      if (btn) {
+        btn.classList.add('bg-light-primary', 'text-light-on-primary');
+        btn.classList.remove('bg-light-surface-container-lowest', 'text-light-on-surface-variant', 'border', 'border-light-outline-variant');
+      }
+      var items = document.querySelectorAll('.gallery-item');
+      items.forEach(function (item) {
+        var itemCat = item.getAttribute('data-category');
+        if (category === 'all' || itemCat === category) {
+          item.classList.remove('hidden');
+        } else {
+          item.classList.add('hidden');
+        }
+      });
+    }
+
+    // Lightbox modal
+    var galleryPhotos = [
+      { src: 'https://lh3.googleusercontent.com/aida/ALJJyrBJK1xx6Jk7SMS8f_MOcFfGuIeHNRF8n1el6RhwJWSqXzGUx3p-FichTYoLIZ2PAFVV9cgvkmcMZmSK0oaty_ZHUwaCtdp1g0eI5E2M1_z8lZq5PR1QG-XNDt5sFqDYae7xvMZv5_UQOPDjb9bVSbVuHzpG-gSvww_dIFdyBxnNmuVsNkDzx8kYSHwWN4X-2NKgw3uesrQFginKAskiSutjSEEC9vK6iCX5X5v2SLv0b7hK8IuxepXPdP4', title: 'Main Reading Hall', caption: 'Individual walnut study desks with warm LED task lamps and power sockets.' },
+      { src: 'https://lh3.googleusercontent.com/aida/ALJJyrA3CgzS-z69bC5lZqIm30L71xuBgBFXC-pW1XcCkySTNFL2KQ_wKGpvV0gBVNNpwx_-o8mCiw8irQdeGgPWnQajFXo5WIBNDCBP8IgWgy6_gDFw490zwpqwhC748rZprBtWtA78e2oGTiC-uGBTSkCXXKl_dNMS9ixZxU4HgrFwOo12csLsdcwLm_z7Lk56qYkwdlvAFebAnVhLmk-xstZF_iQ3wrNCALLOGiP_mRj3l_uM2-_2mqA8Yeo', title: 'Quiet Study Zone', caption: 'High-ceiling air-conditioned reading room with high-speed Wi-Fi.' },
+      { src: 'https://lh3.googleusercontent.com/aida/ALJJyrBJmUXYMfUMnCf2AWzRfZ8aO-rpXpaTw7lfcWWIELw5AcYr5WVjdaKcOMbfZBu1US-V5XMN37WO7sZW7Wqv-QhqPbhb5-kaYDzUzXCp5jYJ1w4sKS5Emf_AQOK6OQf_O18j5bYoY0USfeAJCfU0RLA7gjdIZtlOfDmjJeZe66N_3J1llNp8RZMdBOzY_p2Uld2c7jnTDXskOmLag1QSGhDfU4dsa9Eu4OnCMSqI3v8Q4rqnwCJJJ5fc9-nQ', title: 'Focused Workstations', caption: 'Dedicated exam preparation desks with natural daylight windows.' },
+      { src: 'https://lh3.googleusercontent.com/aida/ALJJyrCziKnQ_ezSW_OAPP1T1r3o4IbRgn_wddEe3SMDymBHqHlSchD0A-x46z6E8yaGYwMomE4wucEi2GX7Va3ORB7aZ1t2d4o-yzeDrtvjNDF-nqYuTw5wr9nFgd6HFEV9osQBoJ3iDKgTbdSFW7OHcsbeFjb7vbXO5W2S6SSM6-__0RqFzeYp8fGFI8DH96g4z_Qe7uu45ME0C7tDD_gi2iIBRs9IUUyUs02zgTo5VF0NTEFnHwwYWaA8t2Lh', title: 'Classic Reading Lounge', caption: 'Warm timber bookshelves and comfortable seating for quiet reading.' },
+      { src: 'https://lh3.googleusercontent.com/aida/ALJJyrAAejxWBdeVn96oWTAHWq_gJ0s-ypFcqG8IdXJx0KFZobaAGrOm6E5ehVQxRZ5KAu-k4jIT547bCuON6KDHzu2HiKV49MB7ly-i_n_rF1FQHhtwTzjq07hcxPojo_mevqOEQWea_HJ7-Pcsk1xra3JgSdRxRlAHnaDSaJSPUCIWqpKcVpliEEbsn9Dlp7cibhAiujbMn4uP7WORxo8K4MPncRJpksOlAjEjKacKB_XOE1ZaAaS-E5k-t3FU', title: 'Architectural Stacks', caption: 'Organized multi-level reference shelves and study tables.' },
+      { src: 'https://lh3.googleusercontent.com/aida/ALJJyrDFFYld8SSiaNpSvEcK1k7cmuEX29PxjsaziUzJhRdAHX1VSqbzluxINl1EBZjaQFjlhIDTKS9k9A7j204hYqEoXov9RJnz0mtRDDMk_5M6U7Td64Q-eOdn5c9DTaH-mJiNDYVF0QJTUh3o8DhNMO30NwAwVP1igIjZF6AxoOx548kujOb8sUHbcW_pG73I-OLzYHP45QjkDTG5siScCgvw3VfSaCZ6Dc3lNfnCv9DzlcXVDB2NEhGArlyQ', title: 'Revision & Note-Taking', caption: 'Spacious, clutter-free desk surface built for long study sessions.' }
+    ];
+    var currentPhotoIndex = 0;
+
+    function openLightbox(index) {
+      currentPhotoIndex = index;
+      renderLightbox();
+      var modal = document.getElementById('lightbox-modal');
+      if (modal) modal.removeAttribute('hidden');
+    }
+    function closeLightbox() {
+      var modal = document.getElementById('lightbox-modal');
+      if (modal) modal.setAttribute('hidden', '');
+    }
+    function stepLightbox(delta) {
+      currentPhotoIndex = (currentPhotoIndex + delta + galleryPhotos.length) % galleryPhotos.length;
+      renderLightbox();
+    }
+    function renderLightbox() {
+      var item = galleryPhotos[currentPhotoIndex];
+      var img = document.getElementById('lightbox-img');
+      var title = document.getElementById('lightbox-title');
+      var caption = document.getElementById('lightbox-caption');
+      if (img) { img.src = item.src; img.alt = item.title; }
+      if (title) title.textContent = item.title;
+      if (caption) caption.textContent = item.caption;
+    }
+
+    // Visit modal
+    function openVisitModal(shiftName) {
+      var modal = document.getElementById('visit-modal');
+      var input = document.getElementById('modal-shift');
+      var success = document.getElementById('modal-visit-success');
+      if (input) input.value = shiftName || 'Full-Day Reserved Desk';
+      if (success) success.setAttribute('hidden', '');
+      if (modal) modal.removeAttribute('hidden');
+    }
+    function closeVisitModal() {
+      var modal = document.getElementById('visit-modal');
+      if (modal) modal.setAttribute('hidden', '');
+    }
+    function handleVisitSubmit(event, successId) {
+      event.preventDefault();
+      var el = document.getElementById(successId);
+      if (el) el.removeAttribute('hidden');
+    }
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') {
+        closeLightbox();
+        closeVisitModal();
+      }
+    });
+  </script>
+
+
+</body></html>
